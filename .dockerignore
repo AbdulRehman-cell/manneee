@@ -1,0 +1,33 @@
+# Node
+node_modules
+npm-debug.log
+yarn-error.log
+
+# Client build artifacts (rebuilt in image)
+client/node_modules
+client/dist
+client/build
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Git
+.git
+.gitignore
+
+# CI/CD
+.github
+
+# Docs
+README.md
+DEPLOY.md
+
+# Misc
+.DS_Store
+*.log
+coverage
+.vscode
+.idea
+docker-compose.yml
